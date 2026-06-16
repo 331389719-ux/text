@@ -1,0 +1,110 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "1192ed57-08a0-4156-ae34-5e4708f07fb8",
+  "files": [],
+  "subMetas": {
+    "e2349": {
+      "importer": "gltf-mesh",
+      "uuid": "1192ed57-08a0-4156-ae34-5e4708f07fb8@e2349",
+      "displayName": "",
+      "id": "e2349",
+      "name": "Mesh.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 46
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e410": {
+      "importer": "gltf-material",
+      "uuid": "1192ed57-08a0-4156-ae34-5e4708f07fb8@5e410",
+      "displayName": "",
+      "id": "5e410",
+      "name": "Material #164.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "703b6": {
+      "importer": "gltf-material",
+      "uuid": "1192ed57-08a0-4156-ae34-5e4708f07fb8@703b6",
+      "displayName": "",
+      "id": "703b6",
+      "name": "d.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74ce9": {
+      "importer": "gltf-scene",
+      "uuid": "1192ed57-08a0-4156-ae34-5e4708f07fb8@74ce9",
+      "displayName": "",
+      "id": "74ce9",
+      "name": "转弯轨道4.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1192ed57-08a0-4156-ae34-5e4708f07fb8@e2349"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "1192ed57-08a0-4156-ae34-5e4708f07fb8@5e410",
+        "1192ed57-08a0-4156-ae34-5e4708f07fb8@703b6"
+      ],
+      "scenes": [
+        "1192ed57-08a0-4156-ae34-5e4708f07fb8@74ce9"
+      ]
+    }
+  }
+}

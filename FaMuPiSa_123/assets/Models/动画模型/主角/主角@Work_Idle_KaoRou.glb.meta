@@ -1,0 +1,115 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "a6c5cccb-7d39-42e3-b9e1-d1881bd297a1",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "a5d48": {
+      "importer": "gltf-animation",
+      "uuid": "a6c5cccb-7d39-42e3-b9e1-d1881bd297a1@a5d48",
+      "displayName": "",
+      "id": "a5d48",
+      "name": "Work_Idle_KaoRou.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0.03333333333333333,
+          "to": 1.600000023841858
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5b9b6": {
+      "importer": "gltf-skeleton",
+      "uuid": "a6c5cccb-7d39-42e3-b9e1-d1881bd297a1@5b9b6",
+      "displayName": "",
+      "id": "5b9b6",
+      "name": "Bip001.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 35
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b9b09": {
+      "importer": "gltf-scene",
+      "uuid": "a6c5cccb-7d39-42e3-b9e1-d1881bd297a1@b9b09",
+      "displayName": "",
+      "id": "b9b09",
+      "name": "主角@Work_Idle_KaoRou.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Bip001|Take 001|BaseLayer",
+        "duration": 1.600000023841858,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Work_Idle_KaoRou",
+            "from": 0.03333333333333333,
+            "to": 1.600000023841858,
+            "wrapMode": 2,
+            "previousId": "a5d48"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [],
+      "skeletons": [
+        "a6c5cccb-7d39-42e3-b9e1-d1881bd297a1@5b9b6"
+      ],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "a6c5cccb-7d39-42e3-b9e1-d1881bd297a1@b9b09"
+      ]
+    }
+  }
+}

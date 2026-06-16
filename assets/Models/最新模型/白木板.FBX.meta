@@ -1,0 +1,228 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ef115215-ece5-4d78-bf34-3dbabe7d252a",
+  "files": [],
+  "subMetas": {
+    "1512c": {
+      "importer": "gltf-mesh",
+      "uuid": "ef115215-ece5-4d78-bf34-3dbabe7d252a@1512c",
+      "displayName": "",
+      "id": "1512c",
+      "name": "白木板.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fde01": {
+      "importer": "texture",
+      "uuid": "ef115215-ece5-4d78-bf34-3dbabe7d252a@fde01",
+      "displayName": "",
+      "id": "fde01",
+      "name": "Map #140.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/Models/最新模型/木条.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0aebe": {
+      "importer": "gltf-material",
+      "uuid": "ef115215-ece5-4d78-bf34-3dbabe7d252a@0aebe",
+      "displayName": "",
+      "id": "0aebe",
+      "name": "Material #4002.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a480": {
+      "importer": "gltf-scene",
+      "uuid": "ef115215-ece5-4d78-bf34-3dbabe7d252a@9a480",
+      "displayName": "",
+      "id": "9a480",
+      "name": "白木板.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #140",
+        "uri": "db://assets/Models/最新模型/木条.jpg"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ef115215-ece5-4d78-bf34-3dbabe7d252a@1512c"
+      ],
+      "skeletons": [],
+      "textures": [
+        "ef115215-ece5-4d78-bf34-3dbabe7d252a@fde01"
+      ],
+      "materials": [
+        "ef115215-ece5-4d78-bf34-3dbabe7d252a@0aebe"
+      ],
+      "scenes": [
+        "ef115215-ece5-4d78-bf34-3dbabe7d252a@9a480"
+      ]
+    },
+    "materials": {
+      "ef115215-ece5-4d78-bf34-3dbabe7d252a@0aebe": {
+        "__type__": "cc.Material",
+        "_name": "",
+        "_objFlags": 0,
+        "__editorExtras__": {},
+        "_native": "",
+        "_effectAsset": {
+          "__uuid__": "c8f66d17-351a-48da-a12c-0212d28575c4",
+          "__expectedType__": "cc.EffectAsset"
+        },
+        "_techIdx": 0,
+        "_defines": [
+          {
+            "USE_ALBEDO_MAP": true
+          },
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "_states": [
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          }
+        ],
+        "_props": [
+          {
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 185,
+              "g": 185,
+              "b": 185,
+              "a": 255
+            },
+            "roughness": 0,
+            "specularIntensity": 0,
+            "mainTexture": {
+              "__uuid__": "93b3d19a-7d01-4901-aeb5-fc2bf2f059b3@6c48a",
+              "__expectedType__": "cc.Texture2D"
+            }
+          },
+          {},
+          {},
+          {},
+          {},
+          {}
+        ]
+      }
+    }
+  }
+}

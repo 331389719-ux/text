@@ -1,0 +1,146 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "74d3a823-da4d-4879-ac8a-3fc0854f6be5",
+  "files": [],
+  "subMetas": {
+    "6dcb8": {
+      "importer": "gltf-mesh",
+      "uuid": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@6dcb8",
+      "displayName": "",
+      "id": "6dcb8",
+      "name": "主角壮.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1420
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3aed3": {
+      "importer": "gltf-embeded-image",
+      "uuid": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@3aed3",
+      "displayName": "",
+      "id": "3aed3",
+      "name": "Map #87.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5a01d": {
+      "importer": "texture",
+      "uuid": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@5a01d",
+      "displayName": "",
+      "id": "5a01d",
+      "name": "Map #87.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@3aed3"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aae53": {
+      "importer": "gltf-material",
+      "uuid": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@aae53",
+      "displayName": "",
+      "id": "aae53",
+      "name": "Material #4443851.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fd346": {
+      "importer": "gltf-scene",
+      "uuid": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@fd346",
+      "displayName": "",
+      "id": "fd346",
+      "name": "主角壮.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #87",
+        "uri": "74d3a823-da4d-4879-ac8a-3fc0854f6be5@3aed3"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "74d3a823-da4d-4879-ac8a-3fc0854f6be5@6dcb8"
+      ],
+      "skeletons": [],
+      "textures": [
+        "74d3a823-da4d-4879-ac8a-3fc0854f6be5@5a01d"
+      ],
+      "materials": [
+        "74d3a823-da4d-4879-ac8a-3fc0854f6be5@aae53"
+      ],
+      "scenes": [
+        "74d3a823-da4d-4879-ac8a-3fc0854f6be5@fd346"
+      ]
+    }
+  }
+}

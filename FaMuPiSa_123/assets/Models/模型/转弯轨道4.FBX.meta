@@ -1,0 +1,143 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "a43a9c49-a5a3-4355-baee-2216fac0cc85",
+  "files": [],
+  "subMetas": {
+    "3f3aa": {
+      "importer": "gltf-mesh",
+      "uuid": "a43a9c49-a5a3-4355-baee-2216fac0cc85@3f3aa",
+      "displayName": "",
+      "id": "3f3aa",
+      "name": "GUIDAO4.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 46
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfae8": {
+      "importer": "texture",
+      "uuid": "a43a9c49-a5a3-4355-baee-2216fac0cc85@bfae8",
+      "displayName": "",
+      "id": "bfae8",
+      "name": "贴图 #3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/Models/模型/轨道.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e410": {
+      "importer": "gltf-material",
+      "uuid": "a43a9c49-a5a3-4355-baee-2216fac0cc85@5e410",
+      "displayName": "",
+      "id": "5e410",
+      "name": "Material #164.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "703b6": {
+      "importer": "gltf-material",
+      "uuid": "a43a9c49-a5a3-4355-baee-2216fac0cc85@703b6",
+      "displayName": "",
+      "id": "703b6",
+      "name": "d.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74ce9": {
+      "importer": "gltf-scene",
+      "uuid": "a43a9c49-a5a3-4355-baee-2216fac0cc85@74ce9",
+      "displayName": "",
+      "id": "74ce9",
+      "name": "转弯轨道4.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "贴图 #3",
+        "uri": "db://assets/Models/模型/轨道.jpg"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a43a9c49-a5a3-4355-baee-2216fac0cc85@3f3aa"
+      ],
+      "skeletons": [],
+      "textures": [
+        "a43a9c49-a5a3-4355-baee-2216fac0cc85@bfae8"
+      ],
+      "materials": [
+        "a43a9c49-a5a3-4355-baee-2216fac0cc85@5e410",
+        "a43a9c49-a5a3-4355-baee-2216fac0cc85@703b6"
+      ],
+      "scenes": [
+        "a43a9c49-a5a3-4355-baee-2216fac0cc85@74ce9"
+      ]
+    }
+  }
+}

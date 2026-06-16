@@ -1,0 +1,153 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "68f87533-9772-427e-9594-796ce8319dc0",
+  "files": [
+    "__original-animation-0.cconb",
+    "__original-animation-1.cconb"
+  ],
+  "subMetas": {
+    "861fa": {
+      "importer": "gltf-animation",
+      "uuid": "68f87533-9772-427e-9594-796ce8319dc0@861fa",
+      "displayName": "",
+      "id": "861fa",
+      "name": "Die.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 0,
+        "sample": 30,
+        "span": {
+          "from": 0.03333333333333333,
+          "to": 2.2666666507720947
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "7adfa": {
+      "importer": "gltf-animation",
+      "uuid": "68f87533-9772-427e-9594-796ce8319dc0@7adfa",
+      "displayName": "",
+      "id": "7adfa",
+      "name": "Point_WQ_GD|Take 001|BaseLayer.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.6333333253860474
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5b9b6": {
+      "importer": "gltf-skeleton",
+      "uuid": "68f87533-9772-427e-9594-796ce8319dc0@5b9b6",
+      "displayName": "",
+      "id": "5b9b6",
+      "name": "Bip001.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 35
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "070af": {
+      "importer": "gltf-scene",
+      "uuid": "68f87533-9772-427e-9594-796ce8319dc0@070af",
+      "displayName": "",
+      "id": "070af",
+      "name": "主角@Die.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Bip001|Take 001|BaseLayer",
+        "duration": 2.2666666507720947,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Die",
+            "from": 0.03333333333333333,
+            "to": 2.2666666507720947,
+            "wrapMode": 0,
+            "previousId": "861fa"
+          }
+        ]
+      },
+      {
+        "name": "Point_WQ_GD|Take 001|BaseLayer",
+        "duration": 1.6333333253860474,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Point_WQ_GD|Take 001|BaseLayer",
+            "from": 0,
+            "to": 1.6333333253860474,
+            "wrapMode": 2,
+            "previousId": "7adfa"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [],
+      "skeletons": [
+        "68f87533-9772-427e-9594-796ce8319dc0@5b9b6"
+      ],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "68f87533-9772-427e-9594-796ce8319dc0@070af"
+      ]
+    }
+  }
+}

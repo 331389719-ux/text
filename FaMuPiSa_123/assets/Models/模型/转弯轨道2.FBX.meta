@@ -1,0 +1,143 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc",
+  "files": [],
+  "subMetas": {
+    "60067": {
+      "importer": "gltf-scene",
+      "uuid": "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@60067",
+      "displayName": "",
+      "id": "60067",
+      "name": "转弯轨道2.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "035c0": {
+      "importer": "gltf-mesh",
+      "uuid": "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@035c0",
+      "displayName": "",
+      "id": "035c0",
+      "name": "对象001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfae8": {
+      "importer": "texture",
+      "uuid": "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@bfae8",
+      "displayName": "",
+      "id": "bfae8",
+      "name": "贴图 #3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/Models/模型/轨道.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e410": {
+      "importer": "gltf-material",
+      "uuid": "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@5e410",
+      "displayName": "",
+      "id": "5e410",
+      "name": "Material #164.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "703b6": {
+      "importer": "gltf-material",
+      "uuid": "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@703b6",
+      "displayName": "",
+      "id": "703b6",
+      "name": "d.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "贴图 #3",
+        "uri": "db://assets/Models/模型/轨道.jpg"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@035c0"
+      ],
+      "skeletons": [],
+      "textures": [
+        "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@bfae8"
+      ],
+      "materials": [
+        "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@5e410",
+        "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@703b6"
+      ],
+      "scenes": [
+        "ec973022-a5e2-4d0e-8fe6-f953bc6dd8cc@60067"
+      ]
+    }
+  }
+}

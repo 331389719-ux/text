@@ -1,0 +1,155 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "69b9f2cb-f192-4037-8347-352a468a60b5",
+  "files": [
+    "__original-animation-0.cconb",
+    "__original-animation-1.cconb"
+  ],
+  "subMetas": {
+    "861fa": {
+      "importer": "gltf-animation",
+      "uuid": "69b9f2cb-f192-4037-8347-352a468a60b5@861fa",
+      "displayName": "",
+      "id": "861fa",
+      "name": "Attack_ChangFuTou.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 0,
+        "sample": 30,
+        "span": {
+          "from": 0.03333333333333333,
+          "to": 1.0333333015441895
+        },
+        "events": [],
+        "speed": 1
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "7adfa": {
+      "importer": "gltf-animation",
+      "uuid": "69b9f2cb-f192-4037-8347-352a468a60b5@7adfa",
+      "displayName": "",
+      "id": "7adfa",
+      "name": "Point_WQ_GD|Take 001|BaseLayer.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.3666666746139526
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5b9b6": {
+      "importer": "gltf-skeleton",
+      "uuid": "69b9f2cb-f192-4037-8347-352a468a60b5@5b9b6",
+      "displayName": "",
+      "id": "5b9b6",
+      "name": "Bip001.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 35
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3f9aa": {
+      "importer": "gltf-scene",
+      "uuid": "69b9f2cb-f192-4037-8347-352a468a60b5@3f9aa",
+      "displayName": "",
+      "id": "3f9aa",
+      "name": "主角@Attack_ChangFuTou.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Bip001|Take 001|BaseLayer",
+        "duration": 1.0333333015441895,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Attack_ChangFuTou",
+            "from": 0.03333333333333333,
+            "to": 1.0333333015441895,
+            "wrapMode": 0,
+            "previousId": "861fa",
+            "speed": 1
+          }
+        ]
+      },
+      {
+        "name": "Point_WQ_GD|Take 001|BaseLayer",
+        "duration": 1.3666666746139526,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Point_WQ_GD|Take 001|BaseLayer",
+            "from": 0,
+            "to": 1.3666666746139526,
+            "wrapMode": 2,
+            "previousId": "7adfa"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [],
+      "skeletons": [
+        "69b9f2cb-f192-4037-8347-352a468a60b5@5b9b6"
+      ],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "69b9f2cb-f192-4037-8347-352a468a60b5@3f9aa"
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "cea5f4c2-856f-4ace-9d1a-df449223031f",
+  "files": [],
+  "subMetas": {
+    "58fd2": {
+      "importer": "gltf-mesh",
+      "uuid": "cea5f4c2-856f-4ace-9d1a-df449223031f@58fd2",
+      "displayName": "",
+      "id": "58fd2",
+      "name": "轨道2.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2e2de": {
+      "importer": "texture",
+      "uuid": "cea5f4c2-856f-4ace-9d1a-df449223031f@2e2de",
+      "displayName": "",
+      "id": "2e2de",
+      "name": "Map #139.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/mucai/Models/最新模型/轨道2.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30ee4": {
+      "importer": "gltf-material",
+      "uuid": "cea5f4c2-856f-4ace-9d1a-df449223031f@30ee4",
+      "displayName": "",
+      "id": "30ee4",
+      "name": "Material #3461.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57eb5": {
+      "importer": "gltf-material",
+      "uuid": "cea5f4c2-856f-4ace-9d1a-df449223031f@57eb5",
+      "displayName": "",
+      "id": "57eb5",
+      "name": "1.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "36e8b": {
+      "importer": "gltf-scene",
+      "uuid": "cea5f4c2-856f-4ace-9d1a-df449223031f@36e8b",
+      "displayName": "",
+      "id": "36e8b",
+      "name": "轨道2.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #139",
+        "uri": "db://assets/mucai/Models/最新模型/轨道2.jpg"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "cea5f4c2-856f-4ace-9d1a-df449223031f@58fd2"
+      ],
+      "skeletons": [],
+      "textures": [
+        "cea5f4c2-856f-4ace-9d1a-df449223031f@2e2de"
+      ],
+      "materials": [
+        "cea5f4c2-856f-4ace-9d1a-df449223031f@30ee4",
+        "cea5f4c2-856f-4ace-9d1a-df449223031f@57eb5"
+      ],
+      "scenes": [
+        "cea5f4c2-856f-4ace-9d1a-df449223031f@36e8b"
+      ]
+    }
+  }
+}

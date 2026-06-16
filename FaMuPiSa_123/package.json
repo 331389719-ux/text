@@ -1,0 +1,10 @@
+{
+  "name": "FaMuPiSa",
+  "uuid": "85f39222-8644-40e2-ad14-e9601e18e89f",
+  "creator": {
+    "version": "3.8.6"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

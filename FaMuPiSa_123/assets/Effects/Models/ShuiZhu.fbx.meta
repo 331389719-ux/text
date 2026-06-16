@@ -1,0 +1,78 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "18ed17b7-c4d0-4d0d-ad77-80c15a52e799",
+  "files": [],
+  "subMetas": {
+    "b7c8a": {
+      "importer": "gltf-mesh",
+      "uuid": "18ed17b7-c4d0-4d0d-ad77-80c15a52e799@b7c8a",
+      "displayName": "",
+      "id": "b7c8a",
+      "name": "ShuiZhu.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4679": {
+      "importer": "gltf-scene",
+      "uuid": "18ed17b7-c4d0-4d0d-ad77-80c15a52e799@b4679",
+      "displayName": "",
+      "id": "b4679",
+      "name": "ShuiZhu.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "18ed17b7-c4d0-4d0d-ad77-80c15a52e799@b7c8a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "18ed17b7-c4d0-4d0d-ad77-80c15a52e799@b4679"
+      ]
+    }
+  }
+}

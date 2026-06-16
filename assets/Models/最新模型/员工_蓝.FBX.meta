@@ -1,0 +1,225 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f",
+  "files": [],
+  "subMetas": {
+    "d09ea": {
+      "importer": "gltf-mesh",
+      "uuid": "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@d09ea",
+      "displayName": "",
+      "id": "d09ea",
+      "name": "员工_蓝.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4387
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7cfd1": {
+      "importer": "texture",
+      "uuid": "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@7cfd1",
+      "displayName": "",
+      "id": "7cfd1",
+      "name": "Map #133.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/Models/最新模型/员工_蓝.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f188": {
+      "importer": "gltf-material",
+      "uuid": "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@7f188",
+      "displayName": "",
+      "id": "7f188",
+      "name": "Material #599.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6f38f": {
+      "importer": "gltf-scene",
+      "uuid": "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@6f38f",
+      "displayName": "",
+      "id": "6f38f",
+      "name": "员工_蓝.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #133",
+        "uri": "db://assets/Models/最新模型/员工_蓝.jpg"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@d09ea"
+      ],
+      "skeletons": [],
+      "textures": [
+        "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@7cfd1"
+      ],
+      "materials": [
+        "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@7f188"
+      ],
+      "scenes": [
+        "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@6f38f"
+      ]
+    },
+    "materials": {
+      "c2a68e15-ee55-4c84-9aeb-8ffd0071e94f@7f188": {
+        "__type__": "cc.Material",
+        "_name": "",
+        "_objFlags": 0,
+        "__editorExtras__": {},
+        "_native": "",
+        "_effectAsset": {
+          "__uuid__": "c8f66d17-351a-48da-a12c-0212d28575c4",
+          "__expectedType__": "cc.EffectAsset"
+        },
+        "_techIdx": 0,
+        "_defines": [
+          {
+            "USE_ALBEDO_MAP": true
+          },
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "_states": [
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          }
+        ],
+        "_props": [
+          {
+            "roughness": 0,
+            "specularIntensity": 0,
+            "mainTexture": {
+              "__uuid__": "6e9b4478-a9b9-4a97-8183-fcf23304a739@6c48a",
+              "__expectedType__": "cc.Texture2D"
+            },
+            "emissiveMap": {
+              "__uuid__": "6e9b4478-a9b9-4a97-8183-fcf23304a739@6c48a",
+              "__expectedType__": "cc.Texture2D"
+            }
+          },
+          {},
+          {},
+          {},
+          {},
+          {}
+        ]
+      }
+    }
+  }
+}

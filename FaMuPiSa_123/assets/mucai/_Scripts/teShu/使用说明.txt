@@ -1,0 +1,17 @@
+configPZ.ts	  	基础参数配置
+
+LogoData.ts    	logo图片存储（转Base64编码）
+
+Loading.ts       	自定义插屏模块（ 隐藏 =>Loading.hide()）;
+
+Multilingual.ts     	游戏内部的多语言logo（Base64 转 SpriteFrame）；
+使用案列:
+    	/** 左上角的logo */
+    	@property({ type: Sprite, tooltip: '左上角的logo' })
+    	logo_left: Sprite = null;
+
+	public curLanguage: string = configPZ.lang;
+
+ 	Multilingual.changeLogo(this.curLanguage,this.logo_left);
+
+图片转Base64的地址：https://www.lddgo.net/convert/imagebasesix

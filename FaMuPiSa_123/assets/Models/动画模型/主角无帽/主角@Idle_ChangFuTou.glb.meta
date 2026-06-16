@@ -1,0 +1,122 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "64dae466-f79c-411d-a919-ad8a98269e1b",
+  "files": [
+    "__original-animation-0.cconb",
+    "__original-animation-1.cconb"
+  ],
+  "subMetas": {
+    "861fa": {
+      "importer": "gltf-animation",
+      "uuid": "64dae466-f79c-411d-a919-ad8a98269e1b@861fa",
+      "displayName": "",
+      "id": "861fa",
+      "name": "Idle_ChangFuTou.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0.03333333333333333,
+          "to": 1.6333333253860474
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "5b9b6": {
+      "importer": "gltf-skeleton",
+      "uuid": "64dae466-f79c-411d-a919-ad8a98269e1b@5b9b6",
+      "displayName": "",
+      "id": "5b9b6",
+      "name": "Bip001.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 35
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6ddd7": {
+      "importer": "gltf-scene",
+      "uuid": "64dae466-f79c-411d-a919-ad8a98269e1b@6ddd7",
+      "displayName": "",
+      "id": "6ddd7",
+      "name": "主角@Idle_ChangFuTou.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Bip001|Take 001|BaseLayer",
+        "duration": 1.6333333253860474,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle_ChangFuTou",
+            "from": 0.03333333333333333,
+            "to": 1.6333333253860474,
+            "wrapMode": 2,
+            "previousId": "861fa"
+          }
+        ]
+      },
+      {
+        "name": "Point_WQ_GD|Take 001|BaseLayer",
+        "duration": 1.6333333253860474,
+        "fps": 30,
+        "splits": []
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [],
+      "skeletons": [
+        "64dae466-f79c-411d-a919-ad8a98269e1b@5b9b6"
+      ],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "64dae466-f79c-411d-a919-ad8a98269e1b@6ddd7"
+      ]
+    }
+  }
+}

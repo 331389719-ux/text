@@ -1,0 +1,228 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "548c9944-fd4b-44d8-b6c6-38a15add25c5",
+  "files": [],
+  "subMetas": {
+    "dad01": {
+      "importer": "gltf-mesh",
+      "uuid": "548c9944-fd4b-44d8-b6c6-38a15add25c5@dad01",
+      "displayName": "",
+      "id": "dad01",
+      "name": "切割机器轨道.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 14
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1b546": {
+      "importer": "texture",
+      "uuid": "548c9944-fd4b-44d8-b6c6-38a15add25c5@1b546",
+      "displayName": "",
+      "id": "1b546",
+      "name": "Map #138.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": false,
+        "imageUuidOrDatabaseUri": "db://assets/Models/最新模型/轨道.jpg"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f2f28": {
+      "importer": "gltf-material",
+      "uuid": "548c9944-fd4b-44d8-b6c6-38a15add25c5@f2f28",
+      "displayName": "",
+      "id": "f2f28",
+      "name": "Material #2685.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "527c1": {
+      "importer": "gltf-scene",
+      "uuid": "548c9944-fd4b-44d8-b6c6-38a15add25c5@527c1",
+      "displayName": "",
+      "id": "527c1",
+      "name": "切割机器轨道.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #138",
+        "uri": "db://assets/Models/最新模型/轨道.jpg"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "548c9944-fd4b-44d8-b6c6-38a15add25c5@dad01"
+      ],
+      "skeletons": [],
+      "textures": [
+        "548c9944-fd4b-44d8-b6c6-38a15add25c5@1b546"
+      ],
+      "materials": [
+        "548c9944-fd4b-44d8-b6c6-38a15add25c5@f2f28"
+      ],
+      "scenes": [
+        "548c9944-fd4b-44d8-b6c6-38a15add25c5@527c1"
+      ]
+    },
+    "materials": {
+      "548c9944-fd4b-44d8-b6c6-38a15add25c5@f2f28": {
+        "__type__": "cc.Material",
+        "_name": "",
+        "_objFlags": 0,
+        "__editorExtras__": {},
+        "_native": "",
+        "_effectAsset": {
+          "__uuid__": "c8f66d17-351a-48da-a12c-0212d28575c4",
+          "__expectedType__": "cc.EffectAsset"
+        },
+        "_techIdx": 0,
+        "_defines": [
+          {
+            "USE_ALBEDO_MAP": true
+          },
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "_states": [
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          }
+        ],
+        "_props": [
+          {
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 158,
+              "g": 158,
+              "b": 158,
+              "a": 255
+            },
+            "roughness": 0,
+            "specularIntensity": 0,
+            "mainTexture": {
+              "__uuid__": "d6e56354-3c1b-4ec8-8503-e410d556f875@6c48a",
+              "__expectedType__": "cc.Texture2D"
+            }
+          },
+          {},
+          {},
+          {},
+          {},
+          {}
+        ]
+      }
+    }
+  }
+}

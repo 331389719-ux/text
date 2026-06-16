@@ -1,0 +1,115 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "14f24736-ffe0-407e-8040-c6e91bba7dc1",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "fddb9": {
+      "importer": "gltf-animation",
+      "uuid": "14f24736-ffe0-407e-8040-c6e91bba7dc1@fddb9",
+      "displayName": "",
+      "id": "fddb9",
+      "name": "Work.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0.03333333333333333,
+          "to": 0.36666667461395264
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "f9d1d": {
+      "importer": "gltf-skeleton",
+      "uuid": "14f24736-ffe0-407e-8040-c6e91bba7dc1@f9d1d",
+      "displayName": "",
+      "id": "f9d1d",
+      "name": "Armature.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 3
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "561cc": {
+      "importer": "gltf-scene",
+      "uuid": "14f24736-ffe0-407e-8040-c6e91bba7dc1@561cc",
+      "displayName": "",
+      "id": "561cc",
+      "name": "挤酱机@Work.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Armature|Take 001|BaseLayer",
+        "duration": 0.36666667461395264,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Work",
+            "from": 0.03333333333333333,
+            "to": 0.36666667461395264,
+            "wrapMode": 2,
+            "previousId": "fddb9"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [],
+      "skeletons": [
+        "14f24736-ffe0-407e-8040-c6e91bba7dc1@f9d1d"
+      ],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "14f24736-ffe0-407e-8040-c6e91bba7dc1@561cc"
+      ]
+    }
+  }
+}
